@@ -1,0 +1,35 @@
+{
+  "symbol": "cRECY",
+  "name": "cRECY",
+  "type": "ERC20",
+  "address": "0x48568467c9eD0898B006B7d24f628b78106B94A5",
+  "ens_address": "",
+  "decimals": 18,
+  "website": "https://recy.life",
+  "logo": {
+    "src": "https://recy.life/assets/crecy-logo-128.png",
+    "width": "128",
+    "height": "128",
+    "ipfs_hash": ""
+  },
+  "support": {
+    "email": "phil@detrash.io",
+    "url": "https://recy.life"
+  },
+  "social": {
+    "blog": "",
+    "chat": "",
+    "discord": "",
+    "facebook": "",
+    "forum": "",
+    "github": "",
+    "gitter": "",
+    "instagram": "",
+    "linkedin": "",
+    "reddit": "",
+    "slack": "",
+    "telegram": "",
+    "twitter": "",
+    "youtube": ""
+  }
+}
